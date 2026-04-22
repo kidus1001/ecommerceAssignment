@@ -164,7 +164,7 @@ const products = [
   {
     id: 7,
     name: "Coffee Maker",
-    price: 59.99,
+    price: 359.99,
     category: "Home & Garden",
     description: "12-cup programmable coffee maker with built-in grinder and thermal carafe.",
     stock: 10,
