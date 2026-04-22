@@ -1,0 +1,61 @@
+================================================================================
+                    NOSTALGIC ECOMMERCE - ASSIGNMENT DOCUMENTATION
+================================================================================
+
+DEVELOPER INFORMATION
+
+Name: Kidus Yosef Habtewold
+ID: ZC9733
+Course: Web Development 2 (LAB)
+Due Date: April 22, 2026 G.C.
+Submitted to: Msc. Tsegamlak Molla 
+
+================================================================================
+HOW TO RUN THE PROJECT
+================================================================================
+
+1. Make sure Node.js is installed on your computer
+
+2. Open terminal in the project folder (ecommerce)
+
+3. Run:
+   npm install
+   npm run dev
+
+4. Open http://localhost:5173 in your browser
+
+================================================================================
+CACHING IMPLEMENTATION
+================================================================================
+
+PRODUCT DATA CACHE:
+- First time you open the app, there is a 500ms delay (loading spinner)
+- Products are saved to localStorage with a timestamp
+- If you refresh within 5 minutes, products load instantly
+- After 5 minutes, the cache expires and you get the 500ms delay again
+
+SEARCH/FILTER CACHE:
+- Last 3 unique searches are saved in localStorage
+- When you click the search box, recent searches appear as suggestions
+- Category filter saves to sessionStorage (stays selected when you refresh)
+
+================================================================================
+ASSUMPTIONS MADE
+================================================================================
+
+1. Stock numbers show availability but do not decrease when adding to cart
+   (Assignment only required displaying stock status)
+
+================================================================================
+TECHNOLOGIES USED
+================================================================================
+
+- React 18 with Vite
+- React Router DOM (navigation)
+- Context API (cart state)
+- localStorage & sessionStorage (caching)
+- Pure CSS (no frameworks)
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================
