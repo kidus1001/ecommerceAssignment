@@ -24,6 +24,8 @@ HOW TO RUN THE PROJECT
 
 4. Open http://localhost:5173 in your browser
 
+5. Live link option - https://nostalgic-ecommerce.vercel.app/
+
 ================================================================================
 CACHING IMPLEMENTATION
 ================================================================================
